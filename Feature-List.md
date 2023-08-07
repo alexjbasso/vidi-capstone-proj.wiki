@@ -1,6 +1,6 @@
 # vidi Feature List
 
-vidi, inspired by Letterboxd and IMDb is a website for users to discover new films, catalogue what they've seen, and leave reviews.
+vidi, inspired by Letterboxd and IMDb, is a website for users to discover new films, catalogue what they've seen, and leave reviews.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
