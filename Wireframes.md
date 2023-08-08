@@ -8,7 +8,8 @@ Log in:
 Sign up:
 <img width="332" alt="2b  Sign up" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/6d330fba-a1de-4326-a38a-74099ced9887">
 
-Profile page
+
+Profile page:
 <img width="1216" alt="3  Profile view" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/5640b8ef-1e8d-4bec-aa15-176cb3ed5012">
 Film details:
 <img width="1165" alt="4a  Film details" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/3b601ba2-aa5e-4870-b50b-bd2116699232">
