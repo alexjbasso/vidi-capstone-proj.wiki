@@ -7,6 +7,7 @@ Log in:
 
 Sign up:
 <img width="332" alt="2b  Sign up" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/6d330fba-a1de-4326-a38a-74099ced9887">
+
 Profile page
 <img width="1216" alt="3  Profile view" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/5640b8ef-1e8d-4bec-aa15-176cb3ed5012">
 Film details:
