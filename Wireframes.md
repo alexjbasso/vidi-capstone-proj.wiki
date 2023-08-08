@@ -4,6 +4,7 @@ Navbar:
 <img width="1665" alt="1a  Navbar" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/28d15a6e-3e42-40d0-a404-d611506f2361">
 Log in:
 <img width="448" alt="2a  Log in" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/18192967-fbdb-4222-87bc-5b55b26bf459">
+
 Sign up:
 <img width="332" alt="2b  Sign up" src="https://github.com/alexjbasso/vidi-capstone-proj/assets/126907020/6d330fba-a1de-4326-a38a-74099ced9887">
 Profile page
