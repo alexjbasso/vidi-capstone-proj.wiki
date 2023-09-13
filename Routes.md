@@ -6,53 +6,53 @@
 - Add film: "/film/new"
 - Edit film: "/film/:filmId/edit"
 - All people: "/people"
-- Person details: "/person/:bookId"
+- Person details: "/person/:personId"
 - Add person: "/person/new"
 - Edit person: "/person/:personId/edit"
 - Profile:"/profile"
 
 # Backend Routes:
 
-Auth Routes: '/api/auth'
+## Auth Routes: '/api/auth'
+- Authenticate: '/'
+- Login: '/login'
+- Logout: '/logout'
+- Sign up: '/signup'
+- Unauthorized:'/unauthorized'
 
-Authenticate:'/'
-Login: '/login'
-Logout: '/logout'
-Sign up: '/signup'
-Unauthorized:'/unauthorized'
-User Routes: '/api/users'
+## User Routes: '/api/users'
+- Login:'/'
+- User:'/int:id'
 
-Login:'/'
-User:'/int:id'
-Books Routes: '/api/books'
+## Films Routes: '/api/films'
+- All films: '/'
+- Single film: '/\<int:id>'
+- Add film: '/new', POST
+- Edit film: '/\<int:id>/edit', PUT
+- Delete film: '/\<int:id>/delete', DELETE
 
-Books:'/'
-Single Book:'/int:id'
-Genre Routes: '/api/genres'
+## People Routes: '/api/people'
+- All people: '/'
+- Single person: '/\<int:id>'
+- Add person: '/new', POST
+- Edit person: '/\<int:id>/edit', PUT
+- Delete person: '/\<int:id>/delete', DELETE
 
-Genres:'/'
-Single Genre:'/int:id'
-Cart Routes: '/api/carts'
+## Review Routes: '/api/reviews'
+- All reviews: '/'
+- All reviews of current user: '/current'
+- All reviews of film: '/film/\<int:filmId>'
+- Single review: '/\<int:id>'
+- Add review: '/new', POST
+- Edit review: '/\<int:id>/edit', PUT
+- Delete review: '/\<int:id>/delete', DELETE
 
-Cart:'/user_cart'
-Single Order:'/int:cartId'
-Create Order:'/int:userId/int:bookId'
-Edit Cart:'/edit/int:cartId'
-Delete Single Cart:'/delete/int:cartId'
-Wishlist Routes: '/api/wishlists'
+## Roles Routes: '/api/roles'
+- Add person to film: '/new', POST
+- Remove person from film: '\<int:id>/delete', DELETE
 
-Wishlist:'/wishlist'
-Create Wishlist:'/int:userId/int:bookId'
-Delete Single Book from Wishlist:'/delete/int:wishlistId'
-Review Routes: '/api/reviews'
-
-Reviews:'/int:bookId'
-Delete Review:'/delete/int:reviewId'
-Create Review:'/int:userId/int:bookId'
-Edit Review:'/edit/int:reviewId'
-Single Review:'/int:reviewId'
-Like Review Routes: '/api/likes'
-
-Likes:'/int:reviewId'
-Create Like:'/int:reviewId/new'
-Delete Like from Review:'/delete/int:likeId'
+## Seen Routes: 'api/seen'
+- Get all users who've seen a film: '/\<int:id>'
+- Get all films a user has seen: '/current'
+- Mark a film as seen: '/\<int:id>', POST
+- Mark a film as unseen: '/\<int:id>', DELETE
