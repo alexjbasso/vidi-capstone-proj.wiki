@@ -5,7 +5,7 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | username    | string    | not null,                 |
-| email       | string    | not null, indexed, unique |
+| email       | string    | not null, unique          |
 | password    | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -15,7 +15,7 @@
 | films       | films     | user                  |
 | people      | people    | user                  |
 | reviews     | reviews   | user                  |
-| seen        | seen_films| user                  |
+| seen_films  | seen_films| user                  |
 
 ## `films`
 | column name | data type | details               |
@@ -36,8 +36,9 @@
 | rship name  | table     | back_populates        |
 |-------------|-----------|-----------------------|
 | user        | users     | films                 |
-| reviews     | reivew    | film                  |
-| seen        | seen_films| film                  |
+| reviews     | reviews   | film                  |
+| roles       | roles     | film                  |
+| seen_films  | seen_films| film                  |
 
 ## `people`
 | column name | data type | details               |
@@ -47,13 +48,13 @@
 | name        | string    | not null              |
 | featured_photo| string  |                       |
 | bio         | string    |                       |
-| born        | date      |                       |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
 | rship name  | table     | back_populates        |
 |-------------|-----------|-----------------------|
 | user        | users     | people                |
+| roles       | roles     | person                |
 
 ## `roles` (Join table on films/people)
 | column name | data type | details               |
