@@ -1,15 +1,15 @@
 # Frontend Routes:
 
-- Home Page: "/"
-- All films: "/films"
-- Film details: "/films/:filmId"
-- Add film: "/film/new"
-- Edit film: "/film/:filmId/edit"
-- All people: "/people"
-- Person details: "/person/:personId"
-- Add person: "/person/new"
-- Edit person: "/person/:personId/edit"
-- Profile:"/profile"
+- Home Page: '/'
+- All films: '/films'
+- Film details: '/films/:filmId'
+- Add film: '/film/new'
+- Edit film: '/film/:filmId/edit'
+- All people: '/people'
+- Person details: '/person/:personId'
+- Add person: '/person/new'
+- Edit person: '/person/:personId/edit'
+- Profile: '/profile'
 
 # Backend Routes:
 
